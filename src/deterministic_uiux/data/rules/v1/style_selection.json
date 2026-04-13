@@ -1,0 +1,38 @@
+{
+  "version": "v1",
+  "default_style_preferences": [
+    "Minimalism & Swiss Style",
+    "Glassmorphism",
+    "Accessible & Ethical"
+  ],
+  "tone_keywords": {
+    "professional": ["professional", "enterprise", "b2b", "corporate", "clean", "trust"],
+    "bold": ["bold", "energetic", "playful", "youth", "loud", "experimental"],
+    "luxury": ["luxury", "premium", "exclusive", "high-end", "elegant"],
+    "technical": ["technical", "developer", "analytics", "data", "dashboard", "ops"],
+    "minimal": ["minimal", "simple", "refined", "calm", "editorial"],
+    "accessible": ["accessible", "inclusive", "government", "healthcare", "education"]
+  },
+  "page_type_boosts": {
+    "landing-page": {
+      "preferred_styles": ["Glassmorphism", "Minimalism & Swiss Style", "Vibrant & Block-based"],
+      "avoid_styles": ["Brutalism"],
+      "motion_bias": ["staggered reveal", "hero image drift"]
+    },
+    "dashboard": {
+      "preferred_styles": ["Minimalism & Swiss Style", "Glassmorphism", "Accessible & Ethical", "Dark Mode (OLED)"],
+      "avoid_styles": ["3D & Hyperrealism", "Brutalism"],
+      "motion_bias": ["count-up metrics", "chart fade-in"]
+    },
+    "pricing-page": {
+      "preferred_styles": ["Minimalism & Swiss Style", "Glassmorphism", "Accessible & Ethical"],
+      "avoid_styles": ["Brutalism", "3D & Hyperrealism"],
+      "motion_bias": ["toggle transition", "accordion reveal"]
+    },
+    "portfolio": {
+      "preferred_styles": ["Vibrant & Block-based", "Minimalism & Swiss Style", "Brutalism"],
+      "avoid_styles": ["Accessible & Ethical"],
+      "motion_bias": ["scroll-linked image reveal", "project hover emphasis"]
+    }
+  }
+}

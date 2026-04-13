@@ -1,0 +1,797 @@
+{
+  "accessibility_targets": {
+    "critical_checks": [
+      "color_contrast",
+      "keyboard_navigation",
+      "focus_visible",
+      "reduced_motion",
+      "no_horizontal_scroll"
+    ],
+    "page_specific_browser_checks": [
+      "hero_visible",
+      "primary_cta_visible"
+    ],
+    "targets": [
+      "Minimum 4.5:1 text contrast for normal text",
+      "Visible keyboard focus on all interactive elements",
+      "44x44px minimum touch targets for primary actions",
+      "Labels or equivalent accessible names for inputs and controls",
+      "Motion respects prefers-reduced-motion"
+    ]
+  },
+  "component_inventory": [
+    {
+      "id": "feature-grid",
+      "label": "Feature grid",
+      "priority": "critical",
+      "sections": [
+        "features"
+      ]
+    },
+    {
+      "id": "headline",
+      "label": "Headline lockup",
+      "priority": "critical",
+      "sections": [
+        "hero"
+      ]
+    },
+    {
+      "id": "primary-cta",
+      "label": "Primary CTA",
+      "priority": "critical",
+      "sections": [
+        "hero",
+        "final-cta"
+      ]
+    },
+    {
+      "id": "visual-anchor",
+      "label": "Hero visual anchor",
+      "priority": "critical",
+      "sections": [
+        "hero"
+      ]
+    },
+    {
+      "id": "logo-row",
+      "label": "Trust logo row",
+      "priority": "important",
+      "sections": [
+        "proof"
+      ]
+    },
+    {
+      "id": "metrics",
+      "label": "Proof metrics",
+      "priority": "important",
+      "sections": [
+        "proof"
+      ]
+    },
+    {
+      "id": "secondary-cta",
+      "label": "Secondary CTA",
+      "priority": "important",
+      "sections": [
+        "hero"
+      ]
+    },
+    {
+      "id": "step-list",
+      "label": "Workflow step list",
+      "priority": "important",
+      "sections": [
+        "workflow"
+      ]
+    },
+    {
+      "id": "faq-link",
+      "label": "FAQ or objection link",
+      "priority": "useful",
+      "sections": [
+        "final-cta"
+      ]
+    }
+  ],
+  "dataset_version": "uiux-pro-max-2026-04-13",
+  "decision_trace": {
+    "color": {
+      "candidates": [
+        {
+          "Background (Hex)": "#F8FAFC",
+          "CTA (Hex)": "#F97316",
+          "Notes": "Trust blue + orange CTA contrast",
+          "Primary (Hex)": "#2563EB",
+          "Product Type": "SaaS (General)",
+          "Secondary (Hex)": "#3B82F6",
+          "Text (Hex)": "#1E293B",
+          "_score": 13.133097
+        },
+        {
+          "Background (Hex)": "#F0F9FF",
+          "CTA (Hex)": "#F97316",
+          "Notes": "Sky blue trust + warm CTA",
+          "Primary (Hex)": "#0EA5E9",
+          "Product Type": "Service Landing Page",
+          "Secondary (Hex)": "#38BDF8",
+          "Text (Hex)": "#0C4A6E",
+          "_score": 9.462856
+        },
+        {
+          "Background (Hex)": "#F5F3FF",
+          "CTA (Hex)": "#10B981",
+          "Notes": "Indigo primary + emerald CTA",
+          "Primary (Hex)": "#6366F1",
+          "Product Type": "Micro SaaS",
+          "Secondary (Hex)": "#818CF8",
+          "Text (Hex)": "#1E1B4B",
+          "_score": 7.563476
+        }
+      ],
+      "fallback_used": false,
+      "query": "SaaS (General) Design a professional landing page for a B2B SaaS analytics platform with clear CTAs and trust signals",
+      "selected_label": "SaaS (General)",
+      "selected_score": 13.133097
+    },
+    "product": {
+      "candidates": [
+        {
+          "Color Palette Focus": "Trust blue + accent contrast",
+          "Dashboard Style (if applicable)": "Data-Dense + Real-Time Monitoring",
+          "Key Considerations": "Balance modern feel with clarity. Focus on CTAs.",
+          "Keywords": "app, b2b, cloud, general, saas, software, subscription",
+          "Landing Page Pattern": "Hero + Features + CTA",
+          "Primary Style Recommendation": "Glassmorphism + Flat Design",
+          "Product Type": "SaaS (General)",
+          "Secondary Styles": "Soft UI Evolution, Minimalism",
+          "_score": 18.699911
+        },
+        {
+          "Color Palette Focus": "Brand primary + trust colors",
+          "Dashboard Style (if applicable)": "N/A - Analytics for conversions",
+          "Key Considerations": "Social proof essential. Show expertise.",
+          "Keywords": "appointment, booking, consultation, conversion, landing, marketing, page, service",
+          "Landing Page Pattern": "Hero-Centric Design",
+          "Primary Style Recommendation": "Hero-Centric + Trust & Authority",
+          "Product Type": "Service Landing Page",
+          "Secondary Styles": "Social Proof-Focused, Storytelling",
+          "_score": 13.942628
+        },
+        {
+          "Color Palette Focus": "Trust Blue (#0066CC) + Green (security) + Neutral",
+          "Dashboard Style (if applicable)": "Claims Analytics Dashboard",
+          "Key Considerations": "Quote calculator. Policy comparison. Claims process. Trust signals. Clear pricing. Security badges.",
+          "Keywords": "insurance, platform",
+          "Landing Page Pattern": "Conversion-Optimized + Trust",
+          "Primary Style Recommendation": "Trust & Authority + Flat Design",
+          "Product Type": "Insurance Platform",
+          "Secondary Styles": "Accessible & Ethical, Minimalism",
+          "_score": 13.578812
+        }
+      ],
+      "fallback_used": false,
+      "query": "Design a professional landing page for a B2B SaaS analytics platform with clear CTAs and trust signals",
+      "selected_label": "SaaS (General)",
+      "selected_score": 18.699911
+    },
+    "style": {
+      "candidates": [
+        {
+          "Accessibility": "✓ WCAG AAA",
+          "Best For": "Enterprise apps, dashboards, documentation sites, SaaS platforms, professional tools",
+          "Complexity": "Low",
+          "Design System Variables": "--spacing: 2rem, --border-radius: 0px, --font-weight: 400-700, --shadow: none, --accent-color: single primary only",
+          "Effects & Animation": "Subtle hover (200-250ms), smooth transitions, sharp shadows if any, clear type hierarchy, fast loading",
+          "Implementation Checklist": "☐ Grid-based layout 12-16 columns, ☐ Typography hierarchy clear, ☐ No unnecessary decorations, ☐ WCAG AAA contrast verified, ☐ Mobile responsive grid",
+          "Keywords": "Clean, simple, spacious, functional, white space, high contrast, geometric, sans-serif, grid-based, essential",
+          "Performance": "⚡ Excellent",
+          "Primary Colors": "Monochromatic, Black #000000, White #FFFFFF",
+          "Style Category": "Minimalism & Swiss Style",
+          "Type": "General",
+          "_boosted_score": 29.682313,
+          "_score": 24.682313
+        },
+        {
+          "Accessibility": "◐ Ensure WCAG",
+          "Best For": "Startups, creative agencies, gaming, social media, youth-focused, entertainment, consumer",
+          "Complexity": "Medium",
+          "Design System Variables": "--block-gap: 48px, --typography-size: 32px+, --color-palette: 4-6 vibrant colors, --animation: continuous pattern, --contrast-ratio: 7:1+",
+          "Effects & Animation": "Large sections (48px+ gaps), animated patterns, bold hover (color shift), scroll-snap, large type (32px+), 200-300ms",
+          "Implementation Checklist": "☐ Block layout with 48px+ gaps, ☐ Large typography 32px+, ☐ 4-6 vibrant colors max, ☐ Animated patterns active, ☐ Scroll-snap enabled, ☐ High contrast verified (7:1+)",
+          "Keywords": "Bold, energetic, playful, block layout, geometric shapes, high color contrast, duotone, modern, energetic",
+          "Performance": "⚡ Good",
+          "Primary Colors": "Neon Green #39FF14, Electric Purple #BF00FF, Vivid Pink #FF1493, Bright Cyan #00FFFF, Sunburst #FFAA00",
+          "Style Category": "Vibrant & Block-based",
+          "Type": "General",
+          "_boosted_score": 20.053147,
+          "_score": 16.053147
+        },
+        {
+          "Accessibility": "✓ WCAG AA",
+          "Best For": "E-commerce product pages, free trial signups, lead generation, SaaS pricing pages, limited-time offers",
+          "Complexity": "Medium",
+          "Design System Variables": "--cta-color: high contrast primary, --form-max-width: 600px, --input-height: 48px, --focus-ring: 3px solid accent, --success-color: #22C55E, --error-color: #EF4444",
+          "Effects & Animation": "Hover states on CTA (color shift, slight scale), form field focus animations, loading spinner, success feedback",
+          "Implementation Checklist": "☐ Single primary CTA visible, ☐ Form fields minimal (3-5), ☐ Trust badges present, ☐ Social proof above fold, ☐ Mobile form optimized, ☐ Loading states implemented, ☐ A/B test ready",
+          "Keywords": "Form-focused, minimalist design, single CTA focus, high contrast, urgency elements, trust signals, social proof, clear value",
+          "Performance": "⚡ Excellent",
+          "Primary Colors": "Primary brand color, high-contrast white/light backgrounds, warning/urgency colors for time-limited offers",
+          "Style Category": "Conversion-Optimized",
+          "Type": "Landing Page",
+          "_boosted_score": 18.484208,
+          "_score": 18.484208
+        },
+        {
+          "Accessibility": "✓ WCAG AA",
+          "Best For": "B2B SaaS, professional services, premium products, e-commerce conversion pages, established brands",
+          "Complexity": "Medium",
+          "Design System Variables": "--avatar-size: 64px, --logo-height: 40px, --star-color: #FBBF24, --metric-font-size: 3rem, --testimonial-bg: #F9FAFB, --blockquote-border: 4px solid accent",
+          "Effects & Animation": "Testimonial carousel animations, logo grid fade-in, stat counter animations (number count-up), review star ratings",
+          "Implementation Checklist": "☐ Testimonials with real photos, ☐ Logo grid 6-12 logos, ☐ Star ratings accessible, ☐ Metrics animated on scroll, ☐ Case studies linked, ☐ Mobile carousel works",
+          "Keywords": "Testimonials prominent, client logos displayed, case studies sections, reviews/ratings, user avatars, success metrics, credibility markers",
+          "Performance": "⚡ Good",
+          "Primary Colors": "Primary brand, trust colors (blue), success/growth colors (green), neutral backgrounds",
+          "Style Category": "Social Proof-Focused",
+          "Type": "Landing Page",
+          "_boosted_score": 17.6214,
+          "_score": 17.6214
+        },
+        {
+          "Accessibility": "⚠ Ensure 4.5:1",
+          "Best For": "Modern SaaS, financial dashboards, high-end corporate, lifestyle apps, modal overlays, navigation",
+          "Complexity": "Medium",
+          "Design System Variables": "--blur-amount: 15px, --glass-opacity: 0.15, --border-color: rgba(255,255,255,0.2), --background: vibrant color, --text-color: light/dark based on BG",
+          "Effects & Animation": "Backdrop blur (10-20px), subtle border (1px solid rgba white 0.2), light reflection, Z-depth",
+          "Implementation Checklist": "☐ Backdrop-filter blur 10-20px, ☐ Translucent white 15-30% opacity, ☐ Subtle border 1px light, ☐ Vibrant background verified, ☐ Text contrast 4.5:1 checked",
+          "Keywords": "Frosted glass, transparent, blurred background, layered, vibrant background, light source, depth, multi-layer",
+          "Performance": "⚠ Good",
+          "Primary Colors": "Translucent white: rgba(255,255,255,0.1-0.3)",
+          "Style Category": "Glassmorphism",
+          "Type": "General",
+          "_boosted_score": 17.301252,
+          "_score": 13.301252
+        },
+        {
+          "Accessibility": "✓ WCAG AAA",
+          "Best For": "Healthcare/medical landing pages, financial services, enterprise software, premium/luxury products, legal services",
+          "Complexity": "Medium",
+          "Design System Variables": "--badge-height: 48px, --trust-color: #1E40AF, --security-green: #059669, --card-shadow: 0 4px 6px rgba(0,0,0,0.1), --metric-highlight: #F59E0B",
+          "Effects & Animation": "Badge hover effects, metric pulse animations, certificate carousel, smooth stat reveal",
+          "Implementation Checklist": "☐ Security badges visible, ☐ Certifications verified, ☐ Metrics with sources, ☐ Professional imagery, ☐ Guarantee clearly stated, ☐ Contact info accessible",
+          "Keywords": "Certificates/badges displayed, expert credentials, case studies with metrics, before/after comparisons, industry recognition, security badges",
+          "Performance": "⚡ Excellent",
+          "Primary Colors": "Professional colors (blue/grey), trust colors, certification badge colors (gold/silver accents)",
+          "Style Category": "Trust & Authority",
+          "Type": "Landing Page",
+          "_boosted_score": 16.344672,
+          "_score": 15.344672
+        },
+        {
+          "Accessibility": "✓ WCAG AAA",
+          "Best For": "Corporate sites, architecture, editorial, SaaS, museums, professional services, documentation",
+          "Complexity": "Low",
+          "Design System Variables": "--grid-columns: 12, --grid-gap: 1rem, --base-unit: 8px, --font-primary: Inter, --color-text: #000000, --color-bg: #FFFFFF, --accent: single vibrant",
+          "Effects & Animation": "display: grid, grid-template-columns: repeat(12 1fr), gap: 1rem, mathematical ratios, clear hierarchy",
+          "Implementation Checklist": "☐ 12-column grid strict, ☐ Spacing mathematical, ☐ Typography hierarchy clear, ☐ Single accent only, ☐ No decorations, ☐ High contrast verified",
+          "Keywords": "Grid system, Helvetica, modular, asymmetric, international style, rational, clean, mathematical spacing",
+          "Performance": "⚡ Excellent",
+          "Primary Colors": "#000000, #FFFFFF, #F5F5F5, single vibrant accent only",
+          "Style Category": "Swiss Modernism 2.0",
+          "Type": "General",
+          "_boosted_score": 15.503515,
+          "_score": 14.503515
+        },
+        {
+          "Accessibility": "✓ WCAG AA",
+          "Best For": "Enterprise SaaS, software tools landing pages, platform services, complex product explanations, B2B products",
+          "Complexity": "Medium",
+          "Design System Variables": "--card-padding: 2rem, --card-radius: 12px, --icon-size: 48px, --grid-gap: 2rem, --section-padding: 4rem 0, --hover-transform: translateY(-4px)",
+          "Effects & Animation": "Card hover effects (lift/scale), icon animations on scroll, feature toggle animations, smooth section transitions",
+          "Implementation Checklist": "☐ Feature grid responsive, ☐ Icons consistent style, ☐ Card hover effects smooth, ☐ Alternating sections contrast, ☐ Benefits clearly stated, ☐ Mobile stacks properly",
+          "Keywords": "Multiple feature sections, grid layout, benefit cards, visual feature demonstrations, interactive elements, problem-solution pairs",
+          "Performance": "⚡ Good",
+          "Primary Colors": "Primary brand, bright secondary colors for feature cards, contrasting accent for CTAs",
+          "Style Category": "Feature-Rich Showcase",
+          "Type": "Landing Page",
+          "_boosted_score": 15.087156,
+          "_score": 15.087156
+        }
+      ],
+      "fallback_used": false,
+      "query": "Design a professional landing page for a B2B SaaS analytics platform with clear CTAs and trust signals professional technical Glassmorphism Minimalism & Swiss Style Vibrant & Block-based",
+      "selected_label": "Minimalism & Swiss Style",
+      "selected_score": 29.682313
+    },
+    "typography": {
+      "candidates": [
+        {
+          "Best For": "SaaS products, web apps, dashboards, B2B, productivity tools",
+          "Body Font": "Plus Jakarta Sans",
+          "CSS Import": "@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');",
+          "Category": "Sans + Sans",
+          "Font Pairing Name": "Friendly SaaS",
+          "Google Fonts URL": "https://fonts.google.com/share?selection.family=Plus+Jakarta+Sans:wght@300;400;500;600;700",
+          "Heading Font": "Plus Jakarta Sans",
+          "Mood/Style Keywords": "friendly, modern, saas, clean, approachable, professional",
+          "Notes": "Single versatile font. Modern alternative to Inter.",
+          "_score": 14.794747
+        },
+        {
+          "Best For": "SaaS, corporate sites, business apps, startups, professional services",
+          "Body Font": "Open Sans",
+          "CSS Import": "@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');",
+          "Category": "Sans + Sans",
+          "Font Pairing Name": "Modern Professional",
+          "Google Fonts URL": "https://fonts.google.com/share?selection.family=Open+Sans:wght@300;400;500;600;700|Poppins:wght@400;500;600;700",
+          "Heading Font": "Poppins",
+          "Mood/Style Keywords": "modern, professional, clean, corporate, friendly, approachable",
+          "Notes": "Geometric Poppins for headings, humanist Open Sans for readability.",
+          "_score": 10.756246
+        },
+        {
+          "Best For": "Premium brands, modern agencies, SaaS, portfolios, startups",
+          "Body Font": "General Sans",
+          "CSS Import": "@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap');",
+          "Category": "Sans + Sans",
+          "Font Pairing Name": "Premium Sans",
+          "Google Fonts URL": "https://fonts.google.com/share?selection.family=DM+Sans:wght@400;500;700",
+          "Heading Font": "Satoshi",
+          "Mood/Style Keywords": "premium, modern, clean, sophisticated, versatile, balanced",
+          "Notes": "Note: Satoshi/General Sans on Fontshare. DM Sans as Google alternative.",
+          "_score": 8.384787
+        }
+      ],
+      "fallback_used": false,
+      "query": "Design a professional landing page for a B2B SaaS analytics platform with clear CTAs and trust signals SaaS (General) professional technical",
+      "selected_label": "Friendly SaaS",
+      "selected_score": 14.794747
+    }
+  },
+  "design_system_recommendation": {
+    "colors": {
+      "Background (Hex)": "#F8FAFC",
+      "CTA (Hex)": "#F97316",
+      "Notes": "Trust blue + orange CTA contrast",
+      "Primary (Hex)": "#2563EB",
+      "Product Type": "SaaS (General)",
+      "Secondary (Hex)": "#3B82F6",
+      "Text (Hex)": "#1E293B",
+      "_score": 13.133097
+    },
+    "product_match": {
+      "Color Palette Focus": "Trust blue + accent contrast",
+      "Dashboard Style (if applicable)": "Data-Dense + Real-Time Monitoring",
+      "Key Considerations": "Balance modern feel with clarity. Focus on CTAs.",
+      "Keywords": "app, b2b, cloud, general, saas, software, subscription",
+      "Landing Page Pattern": "Hero + Features + CTA",
+      "Primary Style Recommendation": "Glassmorphism + Flat Design",
+      "Product Type": "SaaS (General)",
+      "Secondary Styles": "Soft UI Evolution, Minimalism",
+      "_score": 18.699911
+    },
+    "reasoning_rule": {
+      "anti_patterns": "Excessive animation + Dark mode by default",
+      "color_mood": "Trust blue + Accent contrast",
+      "key_effects": "Subtle hover (200-250ms) + Smooth transitions",
+      "recommended_pattern": "Hero + Features + CTA",
+      "severity": "HIGH",
+      "style_priority": "Glassmorphism + Flat Design",
+      "typography_mood": "Professional + Hierarchy"
+    },
+    "style": {
+      "Accessibility": "✓ WCAG AAA",
+      "Best For": "Enterprise apps, dashboards, documentation sites, SaaS platforms, professional tools",
+      "Complexity": "Low",
+      "Design System Variables": "--spacing: 2rem, --border-radius: 0px, --font-weight: 400-700, --shadow: none, --accent-color: single primary only",
+      "Effects & Animation": "Subtle hover (200-250ms), smooth transitions, sharp shadows if any, clear type hierarchy, fast loading",
+      "Implementation Checklist": "☐ Grid-based layout 12-16 columns, ☐ Typography hierarchy clear, ☐ No unnecessary decorations, ☐ WCAG AAA contrast verified, ☐ Mobile responsive grid",
+      "Keywords": "Clean, simple, spacious, functional, white space, high contrast, geometric, sans-serif, grid-based, essential",
+      "Performance": "⚡ Excellent",
+      "Primary Colors": "Monochromatic, Black #000000, White #FFFFFF",
+      "Style Category": "Minimalism & Swiss Style",
+      "Type": "General",
+      "_boosted_score": 29.682313,
+      "_score": 24.682313
+    },
+    "typography": {
+      "Best For": "SaaS products, web apps, dashboards, B2B, productivity tools",
+      "Body Font": "Plus Jakarta Sans",
+      "CSS Import": "@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');",
+      "Category": "Sans + Sans",
+      "Font Pairing Name": "Friendly SaaS",
+      "Google Fonts URL": "https://fonts.google.com/share?selection.family=Plus+Jakarta+Sans:wght@300;400;500;600;700",
+      "Heading Font": "Plus Jakarta Sans",
+      "Mood/Style Keywords": "friendly, modern, saas, clean, approachable, professional",
+      "Notes": "Single versatile font. Modern alternative to Inter.",
+      "_score": 14.794747
+    }
+  },
+  "execution_contract": {
+    "artifacts": [
+      "execute-pack.json",
+      "execute-pack.md",
+      "execution-manifest.template.json",
+      "browser-evidence.template.json"
+    ],
+    "implementation_order": [
+      "hero",
+      "proof",
+      "features",
+      "workflow",
+      "final-cta"
+    ],
+    "stack_guidance": [
+      {
+        "Category": "Forms",
+        "Description": "Prevent default and handle in submit handler",
+        "Do": "onSubmit with preventDefault",
+        "Docs URL": "",
+        "Don't": "onClick on submit button only",
+        "Guideline": "Handle form submission properly",
+        "Severity": "Medium"
+      },
+      {
+        "Category": "Components",
+        "Description": "Keep related components and hooks together",
+        "Do": "Related files in same directory",
+        "Docs URL": "",
+        "Don't": "Flat structure with many files",
+        "Guideline": "Colocate related code",
+        "Severity": "Low"
+      },
+      {
+        "Category": "Animation",
+        "Description": "Continuous bounce is distracting and causes motion sickness",
+        "Do": "Use animate-bounce sparingly on CTAs only",
+        "Docs URL": "",
+        "Don't": "Multiple bounce animations on page",
+        "Guideline": "Limit bounce animations",
+        "Severity": "High"
+      },
+      {
+        "Category": "Responsive",
+        "Description": "Start with mobile styles and add breakpoints",
+        "Do": "Default mobile + md: lg: xl:",
+        "Docs URL": "https://tailwindcss.com/docs/responsive-design",
+        "Don't": "Desktop-first approach",
+        "Guideline": "Mobile-first approach",
+        "Severity": "Medium"
+      }
+    ]
+  },
+  "input_hash": "04334bc56fd7937388114429e202720f1f566d4359d4b1e387d716ff0e00b1bb",
+  "layout_blueprint": {
+    "label": "Conversion Landing Page",
+    "narrative": "Start with offer clarity, then proof, then conviction-building detail, then the close.",
+    "page_type": "landing-page",
+    "sections": [
+      {
+        "components": [
+          "announcement",
+          "headline",
+          "supporting-copy",
+          "primary-cta",
+          "secondary-cta",
+          "visual-anchor"
+        ],
+        "goal": "Explain the offer in a single glance with a dominant visual anchor.",
+        "id": "hero",
+        "title": "Hero"
+      },
+      {
+        "components": [
+          "logo-row",
+          "metrics",
+          "testimonial-snippets"
+        ],
+        "goal": "Reduce skepticism with measurable proof or notable customer signals.",
+        "id": "proof",
+        "title": "Proof Strip"
+      },
+      {
+        "components": [
+          "feature-grid",
+          "icon-lockup",
+          "media-panel"
+        ],
+        "goal": "Show the 3-5 reasons the product wins.",
+        "id": "features",
+        "title": "Feature Story"
+      },
+      {
+        "components": [
+          "step-list",
+          "timeline",
+          "image-stack"
+        ],
+        "goal": "Demonstrate how the product works or what the user receives.",
+        "id": "workflow",
+        "title": "Workflow"
+      },
+      {
+        "components": [
+          "primary-cta",
+          "guarantee-copy",
+          "faq-link"
+        ],
+        "goal": "Close with a low-friction action and a confidence restatement.",
+        "id": "final-cta",
+        "title": "Final CTA"
+      }
+    ],
+    "success_signals": [
+      "Primary CTA is obvious in the first viewport",
+      "One visual anchor dominates the hero",
+      "Proof appears before the final CTA"
+    ]
+  },
+  "motion_rules": {
+    "duration_ms": 180,
+    "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+    "primitives": [
+      "fade-in",
+      "subtle y-translate",
+      "focus ring transition",
+      "staggered reveal",
+      "hero image drift"
+    ],
+    "reduced_motion_policy": "Replace transforms with opacity changes and disable scroll-linked motion.",
+    "style_family": "minimal"
+  },
+  "normalized_brief": {
+    "brief": "Design a professional landing page for a B2B SaaS analytics platform with clear CTAs and trust signals",
+    "canonical_query": "Design a professional landing page for a B2B SaaS analytics platform with clear CTAs and trust signals",
+    "input_hash": "04334bc56fd7937388114429e202720f1f566d4359d4b1e387d716ff0e00b1bb",
+    "keywords": [
+      "professional",
+      "landing",
+      "b2b",
+      "saas",
+      "analytics",
+      "platform",
+      "clear",
+      "ctas",
+      "trust",
+      "signals"
+    ],
+    "page_type": "landing-page",
+    "product_name": "Design a professional landing page for a B2B SaaS analytics",
+    "references": {
+      "notes": [],
+      "screenshots": []
+    },
+    "run_id": "landing-page-04334bc56fd7",
+    "slug": "design-a-professional-landing-page-for-a-b2b-saas-analytics",
+    "source_mode": "new-design",
+    "target_stack": "react-tailwind",
+    "tones": [
+      "professional",
+      "technical"
+    ],
+    "url_context": {
+      "summary": "",
+      "title": "",
+      "url": ""
+    }
+  },
+  "package_version": "0.1.0",
+  "responsiveness_targets": {
+    "requirements": [
+      "No horizontal scroll at required viewports",
+      "Primary action remains visible above the fold for marketing surfaces",
+      "Navigation remains operable on touch and keyboard",
+      "Content density stays readable without overlap"
+    ],
+    "viewports": [
+      {
+        "height": 812,
+        "id": "mobile-375",
+        "label": "Mobile 375",
+        "width": 375
+      },
+      {
+        "height": 1024,
+        "id": "tablet-768",
+        "label": "Tablet 768",
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "id": "desktop-1440",
+        "label": "Desktop 1440",
+        "width": 1440
+      }
+    ]
+  },
+  "rubric_version": "v1",
+  "rules_version": "v1",
+  "run_id": "landing-page-04334bc56fd7",
+  "schema_version": "1.0.0",
+  "stage": "plan",
+  "summary": {
+    "page_type": "landing-page",
+    "primary_pattern": "Conversion Landing Page",
+    "primary_style": "Minimalism & Swiss Style",
+    "product_name": "Design a professional landing page for a B2B SaaS analytics",
+    "source_mode": "new-design"
+  },
+  "target_page": {
+    "page_type": "landing-page",
+    "product_considerations": "Balance modern feel with clarity. Focus on CTAs.",
+    "product_type": "SaaS (General)",
+    "source_mode": "new-design",
+    "target_stack": "react-tailwind"
+  },
+  "token_recommendations": {
+    "css_variables": {
+      "--color-accent": "#F97316",
+      "--color-primary": "#2563EB",
+      "--color-secondary": "#3B82F6",
+      "--color-surface": "#F8FAFC",
+      "--color-text": "#1E293B",
+      "--font-body": "Plus Jakarta Sans",
+      "--font-heading": "Plus Jakarta Sans",
+      "--radius-base": "0.75rem",
+      "--shadow-base": "0 12px 32px rgba(15, 23, 42, 0.08)",
+      "--space-unit": "0.5rem"
+    },
+    "density": "comfortable",
+    "notes": "Prefer airy spacing, a quiet surface hierarchy, and restrained accents.",
+    "spacing_scale": [
+      "0.5rem",
+      "0.75rem",
+      "1rem",
+      "1.5rem",
+      "2rem",
+      "3rem",
+      "4rem"
+    ]
+  },
+  "verification_plan": {
+    "browser_checks": [
+      "no_horizontal_scroll",
+      "layout_consistent",
+      "tap_targets_safe",
+      "hero_visible",
+      "primary_cta_visible"
+    ],
+    "checklist": [
+      {
+        "id": "section-hero",
+        "label": "Implement section: Hero",
+        "type": "coverage"
+      },
+      {
+        "id": "section-proof",
+        "label": "Implement section: Proof Strip",
+        "type": "coverage"
+      },
+      {
+        "id": "section-features",
+        "label": "Implement section: Feature Story",
+        "type": "coverage"
+      },
+      {
+        "id": "section-workflow",
+        "label": "Implement section: Workflow",
+        "type": "coverage"
+      },
+      {
+        "id": "section-final-cta",
+        "label": "Implement section: Final CTA",
+        "type": "coverage"
+      },
+      {
+        "id": "component-feature-grid",
+        "label": "Ship component: Feature grid",
+        "type": "coverage"
+      },
+      {
+        "id": "component-headline",
+        "label": "Ship component: Headline lockup",
+        "type": "coverage"
+      },
+      {
+        "id": "component-primary-cta",
+        "label": "Ship component: Primary CTA",
+        "type": "coverage"
+      },
+      {
+        "id": "component-visual-anchor",
+        "label": "Ship component: Hero visual anchor",
+        "type": "coverage"
+      },
+      {
+        "id": "component-logo-row",
+        "label": "Ship component: Trust logo row",
+        "type": "coverage"
+      },
+      {
+        "id": "component-metrics",
+        "label": "Ship component: Proof metrics",
+        "type": "coverage"
+      },
+      {
+        "id": "component-secondary-cta",
+        "label": "Ship component: Secondary CTA",
+        "type": "coverage"
+      },
+      {
+        "id": "component-step-list",
+        "label": "Ship component: Workflow step list",
+        "type": "coverage"
+      },
+      {
+        "id": "component-faq-link",
+        "label": "Ship component: FAQ or objection link",
+        "type": "coverage"
+      },
+      {
+        "id": "no_horizontal_scroll",
+        "label": "No Horizontal Scroll",
+        "type": "browser"
+      },
+      {
+        "id": "layout_consistent",
+        "label": "Layout Consistent",
+        "type": "browser"
+      },
+      {
+        "id": "tap_targets_safe",
+        "label": "Tap Targets Safe",
+        "type": "browser"
+      },
+      {
+        "id": "hero_visible",
+        "label": "Hero Visible",
+        "type": "browser"
+      },
+      {
+        "id": "primary_cta_visible",
+        "label": "Primary Cta Visible",
+        "type": "browser"
+      }
+    ],
+    "critical_checks": [
+      "color_contrast",
+      "keyboard_navigation",
+      "focus_visible",
+      "reduced_motion",
+      "no_horizontal_scroll"
+    ],
+    "required_viewports": [
+      {
+        "height": 812,
+        "id": "mobile-375",
+        "label": null,
+        "width": 375
+      },
+      {
+        "height": 1024,
+        "id": "tablet-768",
+        "label": null,
+        "width": 768
+      },
+      {
+        "height": 1024,
+        "id": "desktop-1440",
+        "label": null,
+        "width": 1440
+      }
+    ],
+    "rubric_version": "v1",
+    "thresholds": {
+      "pass": 85,
+      "warn": 70
+    },
+    "weights": {
+      "accessibility": 25,
+      "browser_evidence": 15,
+      "coverage": 20,
+      "interaction": 10,
+      "responsive": 20,
+      "tokens": 10
+    }
+  }
+}

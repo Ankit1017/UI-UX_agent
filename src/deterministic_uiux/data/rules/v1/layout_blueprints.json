@@ -1,0 +1,205 @@
+{
+  "version": "v1",
+  "page_types": {
+    "landing-page": {
+      "label": "Conversion Landing Page",
+      "narrative": "Start with offer clarity, then proof, then conviction-building detail, then the close.",
+      "keywords": {
+        "landing": 6,
+        "homepage": 5,
+        "home page": 5,
+        "marketing": 4,
+        "service": 3,
+        "agency": 3,
+        "hero": 2,
+        "cta": 3,
+        "brand": 2
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "title": "Hero",
+          "goal": "Explain the offer in a single glance with a dominant visual anchor.",
+          "components": ["announcement", "headline", "supporting-copy", "primary-cta", "secondary-cta", "visual-anchor"]
+        },
+        {
+          "id": "proof",
+          "title": "Proof Strip",
+          "goal": "Reduce skepticism with measurable proof or notable customer signals.",
+          "components": ["logo-row", "metrics", "testimonial-snippets"]
+        },
+        {
+          "id": "features",
+          "title": "Feature Story",
+          "goal": "Show the 3-5 reasons the product wins.",
+          "components": ["feature-grid", "icon-lockup", "media-panel"]
+        },
+        {
+          "id": "workflow",
+          "title": "Workflow",
+          "goal": "Demonstrate how the product works or what the user receives.",
+          "components": ["step-list", "timeline", "image-stack"]
+        },
+        {
+          "id": "final-cta",
+          "title": "Final CTA",
+          "goal": "Close with a low-friction action and a confidence restatement.",
+          "components": ["primary-cta", "guarantee-copy", "faq-link"]
+        }
+      ],
+      "success_signals": [
+        "Primary CTA is obvious in the first viewport",
+        "One visual anchor dominates the hero",
+        "Proof appears before the final CTA"
+      ]
+    },
+    "dashboard": {
+      "label": "Operational Dashboard",
+      "narrative": "Orient quickly, surface core signals, then support drill-down and monitoring.",
+      "keywords": {
+        "dashboard": 7,
+        "analytics": 6,
+        "admin": 4,
+        "metrics": 4,
+        "kpi": 5,
+        "panel": 3,
+        "data": 3
+      },
+      "sections": [
+        {
+          "id": "topbar",
+          "title": "Top Bar",
+          "goal": "Provide orientation, filters, and primary actions without clutter.",
+          "components": ["page-title", "date-filter", "segment-filter", "primary-action"]
+        },
+        {
+          "id": "kpi-band",
+          "title": "KPI Band",
+          "goal": "Expose headline metrics that define success today.",
+          "components": ["kpi-card", "trend-pill", "status-badge"]
+        },
+        {
+          "id": "primary-chart",
+          "title": "Primary Chart",
+          "goal": "Give the user the most important trend or comparison first.",
+          "components": ["chart-panel", "chart-legend", "summary-callout"]
+        },
+        {
+          "id": "secondary-grid",
+          "title": "Secondary Grid",
+          "goal": "Support comparison, segmentation, or recent activity.",
+          "components": ["table", "secondary-chart", "activity-feed"]
+        },
+        {
+          "id": "insight-rail",
+          "title": "Insight Rail",
+          "goal": "Expose anomalies, alerts, or next actions in a scannable side rail.",
+          "components": ["alert-list", "insight-card", "recommendation-panel"]
+        }
+      ],
+      "success_signals": [
+        "KPIs are readable without scrolling on desktop",
+        "Primary chart remains the dominant focal area",
+        "Filters and actions are obvious and compact"
+      ]
+    },
+    "pricing-page": {
+      "label": "Pricing Page",
+      "narrative": "Frame the value, compare plans cleanly, answer objections, then convert.",
+      "keywords": {
+        "pricing": 7,
+        "plans": 4,
+        "tiers": 4,
+        "compare": 3,
+        "subscription": 3,
+        "billing": 3
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "title": "Pricing Hero",
+          "goal": "State the pricing philosophy and recommended buyer path.",
+          "components": ["headline", "supporting-copy", "billing-toggle"]
+        },
+        {
+          "id": "plan-grid",
+          "title": "Plan Grid",
+          "goal": "Compare plans cleanly and highlight the recommended option.",
+          "components": ["pricing-card", "feature-list", "recommended-badge", "primary-cta"]
+        },
+        {
+          "id": "comparison",
+          "title": "Comparison Table",
+          "goal": "Help power users validate details without reading prose.",
+          "components": ["comparison-table", "feature-checkmark", "sticky-first-column"]
+        },
+        {
+          "id": "faq",
+          "title": "FAQ",
+          "goal": "Answer buying objections before the final conversion ask.",
+          "components": ["accordion", "support-link"]
+        },
+        {
+          "id": "final-cta",
+          "title": "Final CTA",
+          "goal": "Close with a low-friction commitment path.",
+          "components": ["primary-cta", "contact-sales-link"]
+        }
+      ],
+      "success_signals": [
+        "Recommended plan is unmistakable",
+        "Billing toggle does not cause layout shift",
+        "Comparison data is readable on narrow screens"
+      ]
+    },
+    "portfolio": {
+      "label": "Portfolio Page",
+      "narrative": "Lead with the maker's point of view, then show the work and the method.",
+      "keywords": {
+        "portfolio": 7,
+        "case study": 5,
+        "designer": 4,
+        "studio": 3,
+        "creative": 3,
+        "agency": 2
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "title": "Signature Hero",
+          "goal": "Establish a memorable visual stance and clear identity.",
+          "components": ["headline", "portrait-or-work-sample", "availability-badge"]
+        },
+        {
+          "id": "selected-work",
+          "title": "Selected Work",
+          "goal": "Show high-signal projects with enough context to scan fast.",
+          "components": ["project-grid", "case-study-link", "project-meta"]
+        },
+        {
+          "id": "process",
+          "title": "Process",
+          "goal": "Explain how the work gets made and why that matters.",
+          "components": ["step-list", "principles-list"]
+        },
+        {
+          "id": "bio",
+          "title": "About",
+          "goal": "Add credibility and personality without losing momentum.",
+          "components": ["bio-copy", "credentials-list", "testimonial"]
+        },
+        {
+          "id": "contact",
+          "title": "Contact",
+          "goal": "Make the next conversation easy to start.",
+          "components": ["primary-cta", "contact-methods", "social-links"]
+        }
+      ],
+      "success_signals": [
+        "Identity is obvious in the first viewport",
+        "Work samples dominate more than body copy",
+        "Contact path is direct and low friction"
+      ]
+    }
+  }
+}

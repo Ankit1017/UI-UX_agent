@@ -1,0 +1,18 @@
+{
+  "providers": {
+    "codex": {
+      "path": "",
+      "model": "gpt-5.4",
+      "timeout_seconds": 60,
+      "args": [
+        "--model",
+        "{model}"
+      ]
+    },
+    "groq": {
+      "model": "llama-3.3-70b-versatile",
+      "timeout_seconds": 60,
+      "api_base_url": "https://api.groq.com/openai/v1/chat/completions"
+    }
+  }
+}

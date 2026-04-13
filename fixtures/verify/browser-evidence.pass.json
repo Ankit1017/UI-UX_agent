@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "browser-evidence",
+  "plan_input_hash": "04334bc56fd7937388114429e202720f1f566d4359d4b1e387d716ff0e00b1bb",
+  "captured_viewports": {
+    "mobile-375": {
+      "width": 375,
+      "height": 812,
+      "screenshot": "fixtures/verify/mobile-pass.png",
+      "checks": {
+        "no_horizontal_scroll": true,
+        "layout_consistent": true,
+        "tap_targets_safe": true,
+        "hero_visible": true,
+        "primary_cta_visible": true
+      }
+    },
+    "tablet-768": {
+      "width": 768,
+      "height": 1024,
+      "screenshot": "fixtures/verify/tablet-pass.png",
+      "checks": {
+        "no_horizontal_scroll": true,
+        "layout_consistent": true,
+        "tap_targets_safe": true,
+        "hero_visible": true,
+        "primary_cta_visible": true
+      }
+    },
+    "desktop-1440": {
+      "width": 1440,
+      "height": 1024,
+      "screenshot": "fixtures/verify/desktop-pass.png",
+      "checks": {
+        "no_horizontal_scroll": true,
+        "layout_consistent": true,
+        "tap_targets_safe": true,
+        "hero_visible": true,
+        "primary_cta_visible": true
+      }
+    }
+  },
+  "visual_diff": {
+    "baseline_label": "landing-v1",
+    "mismatches": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "browser-evidence",
+  "plan_input_hash": "04334bc56fd7937388114429e202720f1f566d4359d4b1e387d716ff0e00b1bb",
+  "captured_viewports": {
+    "mobile-375": {
+      "width": 375,
+      "height": 812,
+      "screenshot": "fixtures/verify/mobile-fail.png",
+      "checks": {
+        "no_horizontal_scroll": false,
+        "layout_consistent": false,
+        "tap_targets_safe": false,
+        "hero_visible": true,
+        "primary_cta_visible": false
+      }
+    }
+  },
+  "visual_diff": {
+    "baseline_label": "landing-v1",
+    "mismatches": [
+      {"viewport": "mobile-375", "reason": "horizontal overflow"}
+    ]
+  }
+}

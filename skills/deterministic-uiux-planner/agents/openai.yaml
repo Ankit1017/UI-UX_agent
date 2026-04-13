@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deterministic UI/UX Planner"
+  short_description: "Deterministic web UI/UX planning skill"
+  default_prompt: "Use $deterministic-uiux-planner to create a deterministic web UI/UX plan."

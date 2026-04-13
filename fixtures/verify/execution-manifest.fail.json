@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "execute-manifest",
+  "plan_input_hash": "04334bc56fd7937388114429e202720f1f566d4359d4b1e387d716ff0e00b1bb",
+  "target_stack": "react-tailwind",
+  "implemented_sections": [
+    {"id": "hero", "status": "complete", "file": "src/app/page.tsx", "notes": ""},
+    {"id": "proof", "status": "pending", "file": "", "notes": ""},
+    {"id": "features", "status": "complete", "file": "src/app/page.tsx", "notes": ""},
+    {"id": "workflow", "status": "pending", "file": "", "notes": ""},
+    {"id": "final-cta", "status": "pending", "file": "", "notes": ""}
+  ],
+  "implemented_components": [
+    {"id": "headline", "status": "complete", "file": "src/components/sections/Hero.tsx", "notes": ""},
+    {"id": "primary-cta", "status": "complete", "file": "src/components/sections/Hero.tsx", "notes": ""},
+    {"id": "secondary-cta", "status": "pending", "file": "", "notes": ""}
+  ],
+  "token_adoption": {
+    "colors": true,
+    "typography": false,
+    "spacing": false,
+    "radius_shadow": false,
+    "motion": false
+  },
+  "accessibility_checks": {
+    "color_contrast": false,
+    "keyboard_navigation": true,
+    "focus_visible": false,
+    "labeled_inputs": true,
+    "reduced_motion": false
+  },
+  "interaction_checks": {
+    "hover_feedback": false,
+    "tap_targets_safe": false,
+    "primary_action_prominent": true
+  },
+  "browser_evidence_file": "browser-evidence.fail.json",
+  "notes": []
+}

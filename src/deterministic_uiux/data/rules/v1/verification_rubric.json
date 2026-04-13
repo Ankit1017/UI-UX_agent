@@ -1,0 +1,71 @@
+{
+  "version": "v1",
+  "thresholds": {
+    "pass": 85,
+    "warn": 70
+  },
+  "weights": {
+    "coverage": 20,
+    "tokens": 10,
+    "accessibility": 25,
+    "interaction": 10,
+    "responsive": 20,
+    "browser_evidence": 15
+  },
+  "critical_checks": [
+    "color_contrast",
+    "keyboard_navigation",
+    "focus_visible",
+    "reduced_motion",
+    "no_horizontal_scroll"
+  ],
+  "token_keys": [
+    "colors",
+    "typography",
+    "spacing",
+    "radius_shadow",
+    "motion"
+  ],
+  "accessibility_keys": [
+    "color_contrast",
+    "keyboard_navigation",
+    "focus_visible",
+    "labeled_inputs",
+    "reduced_motion"
+  ],
+  "interaction_keys": [
+    "hover_feedback",
+    "tap_targets_safe",
+    "primary_action_prominent"
+  ],
+  "browser_checks": {
+    "default": [
+      "no_horizontal_scroll",
+      "layout_consistent",
+      "tap_targets_safe"
+    ]
+  },
+  "page_type_browser_checks": {
+    "landing-page": [
+      "hero_visible",
+      "primary_cta_visible"
+    ],
+    "dashboard": [
+      "kpi_band_visible",
+      "primary_chart_visible"
+    ],
+    "pricing-page": [
+      "recommended_plan_visible",
+      "comparison_table_readable"
+    ],
+    "portfolio": [
+      "hero_identity_clear",
+      "selected_work_visible"
+    ]
+  },
+  "viewports": [
+    {"id": "mobile-375", "width": 375, "height": 812},
+    {"id": "tablet-768", "width": 768, "height": 1024},
+    {"id": "desktop-1440", "width": 1440, "height": 1024}
+  ]
+}

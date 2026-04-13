@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "stage": "execute-manifest",
+  "plan_input_hash": "04334bc56fd7937388114429e202720f1f566d4359d4b1e387d716ff0e00b1bb",
+  "target_stack": "react-tailwind",
+  "implemented_sections": [
+    {"id": "hero", "status": "complete", "file": "src/app/page.tsx", "notes": ""},
+    {"id": "proof", "status": "complete", "file": "src/app/page.tsx", "notes": ""},
+    {"id": "features", "status": "complete", "file": "src/app/page.tsx", "notes": ""},
+    {"id": "workflow", "status": "complete", "file": "src/app/page.tsx", "notes": ""},
+    {"id": "final-cta", "status": "complete", "file": "src/app/page.tsx", "notes": ""}
+  ],
+  "implemented_components": [
+    {"id": "headline", "status": "complete", "file": "src/components/sections/Hero.tsx", "notes": ""},
+    {"id": "primary-cta", "status": "complete", "file": "src/components/sections/Hero.tsx", "notes": ""},
+    {"id": "secondary-cta", "status": "complete", "file": "src/components/sections/Hero.tsx", "notes": ""},
+    {"id": "visual-anchor", "status": "complete", "file": "src/components/sections/Hero.tsx", "notes": ""},
+    {"id": "logo-row", "status": "complete", "file": "src/components/sections/Proof.tsx", "notes": ""},
+    {"id": "metrics", "status": "complete", "file": "src/components/sections/Proof.tsx", "notes": ""},
+    {"id": "feature-grid", "status": "complete", "file": "src/components/sections/Features.tsx", "notes": ""},
+    {"id": "step-list", "status": "complete", "file": "src/components/sections/Workflow.tsx", "notes": ""},
+    {"id": "faq-link", "status": "complete", "file": "src/components/sections/FinalCta.tsx", "notes": ""}
+  ],
+  "token_adoption": {
+    "colors": true,
+    "typography": true,
+    "spacing": true,
+    "radius_shadow": true,
+    "motion": true
+  },
+  "accessibility_checks": {
+    "color_contrast": true,
+    "keyboard_navigation": true,
+    "focus_visible": true,
+    "labeled_inputs": true,
+    "reduced_motion": true
+  },
+  "interaction_checks": {
+    "hover_feedback": true,
+    "tap_targets_safe": true,
+    "primary_action_prominent": true
+  },
+  "browser_evidence_file": "browser-evidence.pass.json",
+  "notes": []
+}

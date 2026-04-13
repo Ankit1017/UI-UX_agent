@@ -1,0 +1,52 @@
+{
+  "version": "v1",
+  "page_types": {
+    "landing-page": {
+      "components": [
+        {"id": "headline", "label": "Headline lockup", "priority": "critical", "sections": ["hero"]},
+        {"id": "primary-cta", "label": "Primary CTA", "priority": "critical", "sections": ["hero", "final-cta"]},
+        {"id": "secondary-cta", "label": "Secondary CTA", "priority": "important", "sections": ["hero"]},
+        {"id": "visual-anchor", "label": "Hero visual anchor", "priority": "critical", "sections": ["hero"]},
+        {"id": "logo-row", "label": "Trust logo row", "priority": "important", "sections": ["proof"]},
+        {"id": "metrics", "label": "Proof metrics", "priority": "important", "sections": ["proof"]},
+        {"id": "feature-grid", "label": "Feature grid", "priority": "critical", "sections": ["features"]},
+        {"id": "step-list", "label": "Workflow step list", "priority": "important", "sections": ["workflow"]},
+        {"id": "faq-link", "label": "FAQ or objection link", "priority": "useful", "sections": ["final-cta"]}
+      ]
+    },
+    "dashboard": {
+      "components": [
+        {"id": "date-filter", "label": "Date filter", "priority": "critical", "sections": ["topbar"]},
+        {"id": "segment-filter", "label": "Segment filter", "priority": "important", "sections": ["topbar"]},
+        {"id": "primary-action", "label": "Primary action", "priority": "important", "sections": ["topbar"]},
+        {"id": "kpi-card", "label": "KPI card", "priority": "critical", "sections": ["kpi-band"]},
+        {"id": "trend-pill", "label": "Trend pill", "priority": "important", "sections": ["kpi-band"]},
+        {"id": "chart-panel", "label": "Primary chart panel", "priority": "critical", "sections": ["primary-chart"]},
+        {"id": "summary-callout", "label": "Summary callout", "priority": "important", "sections": ["primary-chart"]},
+        {"id": "table", "label": "Data table", "priority": "important", "sections": ["secondary-grid"]},
+        {"id": "activity-feed", "label": "Activity feed", "priority": "useful", "sections": ["secondary-grid"]},
+        {"id": "insight-card", "label": "Insight card", "priority": "important", "sections": ["insight-rail"]}
+      ]
+    },
+    "pricing-page": {
+      "components": [
+        {"id": "billing-toggle", "label": "Billing toggle", "priority": "important", "sections": ["hero"]},
+        {"id": "pricing-card", "label": "Pricing card", "priority": "critical", "sections": ["plan-grid"]},
+        {"id": "recommended-badge", "label": "Recommended plan badge", "priority": "important", "sections": ["plan-grid"]},
+        {"id": "comparison-table", "label": "Comparison table", "priority": "critical", "sections": ["comparison"]},
+        {"id": "accordion", "label": "FAQ accordion", "priority": "important", "sections": ["faq"]},
+        {"id": "contact-sales-link", "label": "Contact sales link", "priority": "useful", "sections": ["final-cta"]}
+      ]
+    },
+    "portfolio": {
+      "components": [
+        {"id": "portrait-or-work-sample", "label": "Hero work sample", "priority": "critical", "sections": ["hero"]},
+        {"id": "availability-badge", "label": "Availability badge", "priority": "useful", "sections": ["hero"]},
+        {"id": "project-grid", "label": "Project grid", "priority": "critical", "sections": ["selected-work"]},
+        {"id": "case-study-link", "label": "Case study link", "priority": "important", "sections": ["selected-work"]},
+        {"id": "principles-list", "label": "Process principles", "priority": "important", "sections": ["process"]},
+        {"id": "contact-methods", "label": "Contact methods", "priority": "important", "sections": ["contact"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "version": "v1",
+  "style_families": {
+    "minimal": {
+      "radius": "0.75rem",
+      "shadow": "0 12px 32px rgba(15, 23, 42, 0.08)",
+      "space_unit": "0.5rem",
+      "spacing_scale": ["0.5rem", "0.75rem", "1rem", "1.5rem", "2rem", "3rem", "4rem"],
+      "density": "comfortable",
+      "notes": "Prefer airy spacing, a quiet surface hierarchy, and restrained accents."
+    },
+    "glassmorphism": {
+      "radius": "1rem",
+      "shadow": "0 20px 40px rgba(15, 23, 42, 0.18)",
+      "space_unit": "0.5rem",
+      "spacing_scale": ["0.5rem", "0.75rem", "1rem", "1.5rem", "2rem", "2.5rem", "4rem"],
+      "density": "balanced",
+      "notes": "Use layered translucent surfaces sparingly and keep text contrast explicit."
+    },
+    "dark-mode": {
+      "radius": "0.875rem",
+      "shadow": "0 18px 36px rgba(0, 0, 0, 0.35)",
+      "space_unit": "0.5rem",
+      "spacing_scale": ["0.5rem", "0.75rem", "1rem", "1.25rem", "1.75rem", "2.5rem", "3rem"],
+      "density": "dense",
+      "notes": "Keep panels separated by depth and contrast rather than thick borders."
+    },
+    "accessible": {
+      "radius": "0.75rem",
+      "shadow": "0 10px 24px rgba(15, 23, 42, 0.1)",
+      "space_unit": "0.5rem",
+      "spacing_scale": ["0.5rem", "0.75rem", "1rem", "1.5rem", "2rem", "3rem", "4rem"],
+      "density": "comfortable",
+      "notes": "Bias toward larger type, clearer affordances, and fewer decorative treatments."
+    },
+    "brutalism": {
+      "radius": "0rem",
+      "shadow": "none",
+      "space_unit": "0.5rem",
+      "spacing_scale": ["0.5rem", "1rem", "1.5rem", "2rem", "3rem", "4rem", "5rem"],
+      "density": "punchy",
+      "notes": "Keep blocks sharp and deliberate; ornament should come from composition not polish."
+    },
+    "vibrant": {
+      "radius": "1rem",
+      "shadow": "0 22px 44px rgba(15, 23, 42, 0.16)",
+      "space_unit": "0.5rem",
+      "spacing_scale": ["0.5rem", "0.75rem", "1rem", "1.5rem", "2rem", "3rem", "5rem"],
+      "density": "expressive",
+      "notes": "Use larger gaps and bolder type so the palette feels intentional rather than noisy."
+    }
+  },
+  "motion_profiles": {
+    "minimal": {
+      "duration_ms": 180,
+      "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "primitives": ["fade-in", "subtle y-translate", "focus ring transition"]
+    },
+    "glassmorphism": {
+      "duration_ms": 240,
+      "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "primitives": ["blur-backed fade-in", "layered hover shift", "soft scale emphasis"]
+    },
+    "dark-mode": {
+      "duration_ms": 200,
+      "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "primitives": ["glow fade", "chart opacity reveal", "panel elevation shift"]
+    },
+    "accessible": {
+      "duration_ms": 160,
+      "easing": "ease-out",
+      "primitives": ["opacity reveal", "outline transition", "accordion expand"]
+    },
+    "brutalism": {
+      "duration_ms": 100,
+      "easing": "linear",
+      "primitives": ["hard cut swap", "instant color shift"]
+    },
+    "vibrant": {
+      "duration_ms": 220,
+      "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "primitives": ["block slide", "color wipe", "poster-scale hover"]
+    }
+  }
+}
